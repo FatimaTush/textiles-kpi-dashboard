@@ -58,7 +58,7 @@ Unique Customers (Named) and % Unidentified Customers both treat the placeholder
 
 ## Inventory
 
-**Zero-Stock Flags.** Number of orders recorded against a stock level of zero.
+**Zero-Stock Flags.** Number of orders recorded against a stock level of zero. Recorded Stock Level is a spot-check and not a running inventory ledger, so this is a flag and not an inventory count.
 
     COUNT(CASE WHEN Recorded Stock Level = 0 THEN Order ID END)
 
